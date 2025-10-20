@@ -4,7 +4,7 @@
 
 Este proyecto demuestra la construcción de un **pipeline analítico robusto** completo, enfocado en transformar datos de ventas minoristas dispersos en inteligencia de negocio estratégica. El objetivo es proporcionar *insights* accionables sobre el comportamiento del consumidor, la eficiencia de los canales de pago y el rendimiento de las categorías de productos a través de una metodología basada en Python, SQL y visualización.
 
-## **🛠 Stack Tecnológico y Metodología**
+## **Stack Tecnológico y Metodología**
 
 El proyecto valida la competencia en el ciclo de vida del análisis de datos, desde la limpieza hasta la comunicación de resultados.
 
